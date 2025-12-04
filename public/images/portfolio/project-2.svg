@@ -1,0 +1,23 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="projectGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1a2e;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#1c4faf;stop-opacity:0.4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="400" fill="url(#projectGrad2)"/>
+
+  <!-- Project 2: E-commerce -->
+  <text x="300" y="150" font-size="48" font-weight="bold" fill="#d7e5f3" text-anchor="middle" font-family="Montserrat">
+    E-Commerce
+  </text>
+  <text x="300" y="220" font-size="24" fill="#ffffff" text-anchor="middle" font-family="Inter">
+    Tienda Digital
+  </text>
+
+  <!-- Decorative elements -->
+  <circle cx="150" cy="100" r="18" fill="#1c4faf" opacity="0.2"/>
+  <rect x="80" y="280" width="40" height="40" fill="#d7e5f3" opacity="0.15" rx="4"/>
+  <path d="M 480 120 L 520 140 L 500 180 Z" fill="#1c4faf" opacity="0.2"/>
+</svg>

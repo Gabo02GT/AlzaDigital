@@ -1,0 +1,20 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="avatar3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1a2e" />
+      <stop offset="100%" style="stop-color:#335b89" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <circle cx="100" cy="100" r="100" fill="url(#avatar3)"/>
+  
+  <!-- Head -->
+  <circle cx="100" cy="80" r="36" fill="#d7e5f3"/>
+  
+  <!-- Body -->
+  <ellipse cx="100" cy="158" rx="42" ry="48" fill="#d7e5f3"/>
+  
+  <!-- Hair short -->
+  <rect x="65" y="50" width="70" height="25" fill="#335b89" rx="10"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1c4faf" />
+      <stop offset="100%" style="stop-color:#0a1a2e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="100" fill="url(#brandGrad)"/>
+
+  <!-- "A" letter design -->
+  <path d="M 60 150 L 100 50 L 140 150 M 75 110 L 125 110" stroke="#d7e5f3" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Decorative dots -->
+  <circle cx="50" cy="60" r="4" fill="#d7e5f3" opacity="0.6"/>
+  <circle cx="150" cy="140" r="4" fill="#d7e5f3" opacity="0.6"/>
+</svg>
